@@ -1,4 +1,4 @@
-package com.ali.dotenv;
+package com.dotenv;
 
 import org.springframework.boot.env.PropertySourceLoader;
 import org.springframework.core.env.PropertiesPropertySource;
